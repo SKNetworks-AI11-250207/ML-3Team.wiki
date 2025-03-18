@@ -1,1 +1,0 @@
-https://github.com/encore-SKN11/ML-3Team/wiki/GitHub-Remote-Repository-%EC%84%A4%EC%A0%95
