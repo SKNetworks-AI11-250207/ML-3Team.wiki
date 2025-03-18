@@ -1,0 +1,2 @@
+* [GitHub Remote Repository](https://github.com/encore-SKN11/ML-3Team/wiki/GitHub-Remote-Repository-%EC%84%A4%EC%A0%95)
+* [어떤 머신러닝 모델을 적용할까](https://github.com/encore-SKN11/ML-3Team/wiki/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EC%96%B4%EB%96%A4-%EA%B1%B8-%EC%A0%81%EC%9A%A9%ED%95%A0%EA%B9%8C)
