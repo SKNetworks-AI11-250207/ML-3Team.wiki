@@ -54,6 +54,7 @@ git remote add origin https://github.com/encore-SKN11/ML-3Team.git
 ### 5️⃣ git pull origin main
 
 - git pull 을 한 번 더 해서 코드를 당겨와줍니다
+- 저는 이미 pull 받아와서 사진처럼 이미 업데이트되었다고 뜹니다~
 
 ![image](https://github.com/user-attachments/assets/ef401c45-b87f-4cc4-849a-528d9512f681)
 
