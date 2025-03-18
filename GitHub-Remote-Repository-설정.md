@@ -4,7 +4,7 @@ https://github.com/encore-SKN11/ML-3Team
 
 ### 1️⃣ git remote -v
 
-![스크린샷 2025-03-18 092253](https://github.com/user-attachments/assets/3a7884cc-8847-4d88-8fe9-d2664a16b736)
+![스크린샷 2025-03-18 091044](https://github.com/user-attachments/assets/51343f33-b616-4c25-bdb5-e21b73042f90)
 
 - 확인해야 할 것
     - git branch
@@ -55,7 +55,7 @@ git remote add origin https://github.com/encore-SKN11/ML-3Team.git
 
 - git pull 을 한 번 더 해서 코드를 당겨와줍니다
 
-![스크린샷 2025-03-18 093455](https://github.com/user-attachments/assets/72e56830-4602-4506-9020-a2fc6b3606ec)
+![image](https://github.com/user-attachments/assets/ef401c45-b87f-4cc4-849a-528d9512f681)
 
 <br/><br/>
 
